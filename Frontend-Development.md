@@ -1,3 +1,8 @@
+# Dev Environment
+* npm
+* Vue CLI: `npm install -g @vue/cli`
+
+
 # Quickstart
 ```sh
 npm install
@@ -5,24 +10,41 @@ npm run dev
 ```
 
 # Resources
-* [VueJS Quickstart Guide](https://vuejs.org/guide/quick-start.html)
 * [VueJS CLI](https://cli.vuejs.org/#getting-started)
-* [Building a PWA with Vue](https://blog.logrocket.com/building-pwa-vue/)
 * [PWA Plugin Docs](https://cli.vuejs.org/core-plugins/pwa.html)
+* [Vue PWA from Scratch](https://www.vuemastery.com/blog/getting-started-with-pwas-and-vue3/)
 
 # How Vue was Installed
 
 ```sh
-npm init vue@latest
+vue create game-night
 
-✔ Project name: … game-night
-✔ Add TypeScript? … Yes
-✔ Add JSX Support? … No
-✔ Add Vue Router for Single Page Application development? … Yes
-✔ Add Pinia for state management? … No
-✔ Add Vitest for Unit testing? … No
-✔ Add Cypress for both Unit and End-to-End testing? … No
-✔ Add ESLint for code quality? … Yes
-✔ Add Prettier for code formatting? … Yes
+Vue CLI v5.0.4
+? Please pick a preset: Manually select features
+? Check the features needed for your project: (Press <space> to select, <a> to toggle 
+all, <i> to invert selection, and <enter> to proceed)
+ ◉ Babel
+ ◉ TypeScript
+ ◉ Progressive Web App (PWA) Support
+ ◉ Router
+ ◯ Vuex
+ ◯ CSS Pre-processors
+❯◉ Linter / Formatter
+ ◯ Unit Testing
+ ◯ E2E Testing
+? Choose a version of Vue.js that you want to start the project with (Use arrow keys)
+❯ 3.x 
+
+? Use class-style component syntax? No
+? Use Babel alongside TypeScript (required for modern mode, auto-detected polyfills, 
+transpiling JSX)? Yes
+? Use history mode for router? (Requires proper server setup for index fallback in 
+production) Yes
+? Pick a linter / formatter config: 
+  ESLint with error prevention only 
+  ESLint + Airbnb config 
+  ESLint + Standard config 
+❯ ESLint + Prettier 
+
 ```
-**Note:** The packages selected as **No** can be installed later and are the recommended Vue ecosystem tools to use. We should try using those first unless there are compelling reasons to use something else.
+**Note:** The packages selected as **No** can be installed later and are the recommended Vue ecosystem tools to use. We should try using those first unless there are compelling reasons to use something else. Use Vue CLI as much as possible.
