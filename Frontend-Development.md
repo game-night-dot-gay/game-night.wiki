@@ -1,12 +1,23 @@
 # Dev Environment
-* npm
-* Vue CLI: `npm install -g @vue/cli`
+```sh
+# NPM
+yay -Sy npm
 
+# Vue CLI
+npm install -g @vue/cli
+
+# http-server (For local prod testing)
+npm install --global http-server
+```
 
 # Quickstart
 ```sh
+# Dev
 npm install
 npm run dev
+
+# Local Prod
+npm run build && npx http-server dist
 ```
 
 # Resources
