@@ -1,5 +1,3 @@
-# game-night Frontend Development
-
 # Quickstart
 ```sh
 npm install
