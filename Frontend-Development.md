@@ -8,6 +8,7 @@ npm run dev
 * [VueJS Quickstart Guide](https://vuejs.org/guide/quick-start.html)
 * [VueJS CLI](https://cli.vuejs.org/#getting-started)
 * [Building a PWA with Vue](https://blog.logrocket.com/building-pwa-vue/)
+* [PWA Plugin Docs](https://cli.vuejs.org/core-plugins/pwa.html)
 
 # How Vue was Installed
 
