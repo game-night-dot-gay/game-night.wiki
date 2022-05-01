@@ -24,4 +24,4 @@ npm init vue@latest
 ✔ Add ESLint for code quality? … Yes
 ✔ Add Prettier for code formatting? … Yes
 ```
-**Note:** The packages selected as **No** can be installed later and are the recommended Vue ecosystem tools to use. We should try using those first unless their are compelling reasons to use something else.
+**Note:** The packages selected as **No** can be installed later and are the recommended Vue ecosystem tools to use. We should try using those first unless there are compelling reasons to use something else.
